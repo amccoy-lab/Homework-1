@@ -543,3 +543,26 @@ main {
     }
 
 }
+/* Project website button */
+
+.project-link {
+    display: inline-block;
+    background-color: #602080;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+.project-link:hover {
+    background-color: #8750b5;
+    color: #ffffff;
+}
+
+.project-link:focus-visible {
+    outline: 3px solid #602080;
+    outline-offset: 4px;
+}
+
