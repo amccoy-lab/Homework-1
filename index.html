@@ -1,130 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Armani McCoy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+    <header id="header">
+        <h1>Welcome to My Website</h1>
+
+       <nav aria-label="Main navigation">
+    <a href="index.html">Home</a> |
+    <a href="project.html">Projects</a> |
+    <a href="about.html">About</a> |
+    <a href="interactive.html">Interactive</a>
+</nav>
+    </header>
+
+    <main>
+        <section id="about" class="content-box">
+            <div class="about-text">
+                <h2>More on Ms. McCoy</h2>
+                <p>
+                    Hello, my name is Armani McCoy. I am from Philadelphia and I am
+                    currently attending college while working toward my associate
+                    degree in Information Technology. I enjoy learning new technology
+                    skills and improving my web development knowledge.
+                </p>
+            </div>
+
+            <img
+                src="welcome 2.jpg"
+                alt="A laptop, notebook, and plant arranged on a pink desk"
+                class="welcome-image"
+            >
+        </section>
+
+        <section id="goals" class="content-box">
+            <h2>My Goals</h2>
+
+            <div class="goals-grid">
+                <article class="card">
+                    <h3>Education</h3>
+                    <p>
+                        My goal is to complete my associate degree and continue building
+                        skills in web development, technology, and digital media.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Career</h3>
+                    <p>
+                        I want to build a successful career where I can use technology
+                        to solve problems and continue learning new programming skills.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="hobbies" class="content-box">
+            <h2>My Hobbies</h2>
+
+            <ul>
+                <li>Watching sports</li>
+                <li>Learning web development</li>
+                <li>Listening to music</li>
+                <li>Spending time with family and friends</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 Armani McCoy</p>
+    </footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Welcome - Armani McCoy</title>
-
+    <title>Home - Armani McCoy Portfolio</title>
     <link rel="stylesheet" href="mystyle.css">
-    <script src="milestone4.js" defer></script>
 </head>
 
 <body>
 
-    <header id="header">
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
 
+    <header id="header">
         <h1>Welcome to My Portfolio</h1>
 
         <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="project.html">Projects</a> |
-            <a href="about.html">About</a> |
-            <a href="interactive.html">Interactive Dashboard</a>
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="project.html">Projects</a>
+            <a href="about.html">About</a>
         </nav>
-
     </header>
 
-    <main>
+    <main id="main-content">
 
-        <section class="content-box">
-
-            <h2>Welcome!</h2>
-
-            <img src="welcome 2.jpg"
-                 alt="Photo of IT student"
-                 width="300">
+        <section id="about" class="content-box">
+            <h2>About Me</h2>
 
             <p>
-                Hello, my name is Armani McCoy.
-                I am from Philadelphia and currently
-                pursuing an associate degree in
-                Information Technology.
+                Hello, my name is Armani McCoy. I am from
+                Philadelphia, and I am currently attending
+                college while working toward my associate
+                degree in Information Technology.
+
+                I enjoy learning new technology skills
+                and improving my web development knowledge.
             </p>
 
-            <p>
-                Welcome to my portfolio website, where
-                I share my projects, academic goals,
-                and progress in web development.
-            </p>
-
+            <img
+                src="welcome 2.jpg"
+                alt="Image representing my interest in Information Technology"
+                class="portfolio-image"
+            >
         </section>
 
-        <section class="content-box">
-
+        <section id="goals" class="content-box">
             <h2>My Goals</h2>
 
             <div class="goals-grid">
 
-                <article class="content-box">
-
-                    <h3>Academic Goals</h3>
-
-                    <ul>
-                        <li>Complete my associate degree.</li>
-                        <li>Improve my web development skills.</li>
-                        <li>Learn more about Information Technology.</li>
-                    </ul>
-
+                <article class="card">
+                    <h3>Education</h3>
+                    <p>
+                        My goal is to complete my associate
+                        degree and continue building skills
+                        in web development, technology,
+                        and digital media.
+                    </p>
                 </article>
 
-                <article class="content-box">
-
-                    <h3>Career Goals</h3>
-
-                    <ul>
-                        <li>Build a successful career in technology.</li>
-                        <li>Gain hands-on experience.</li>
-                        <li>Continue learning new technical skills.</li>
-                    </ul>
-
+                <article class="card">
+                    <h3>Career</h3>
+                    <p>
+                        I want to build a successful career
+                        where I can use technology to solve
+                        problems and continue learning new
+                        programming skills.
+                    </p>
                 </article>
 
             </div>
-
         </section>
 
-        <section class="content-box">
-
-            <h2>My Interests and Hobbies</h2>
+        <section id="hobbies" class="content-box">
+            <h2>My Hobbies</h2>
 
             <ul>
-                <li>Technology</li>
-                <li>Web development</li>
-                <li>Creative writing</li>
-                <li>Learning new skills</li>
+                <li>Watching sports</li>
+                <li>Learning web development</li>
+                <li>Listening to music</li>
+                <li>Spending time with family and friends</li>
             </ul>
-
-        </section>
-
-        <section class="content-box">
-
-            <h2>Random Fun Fact</h2>
-
-            <p>
-                Click the button below to discover
-                an interesting random fact!
-            </p>
-
-            <button type="button" id="factButton">
-                Get a Fun Fact
-            </button>
-
-            <p id="factDisplay" role="status">
-                Your fun fact will appear here.
-            </p>
-
         </section>
 
     </main>
 
     <footer id="footer">
-
         <p>&copy; 2026 Armani McCoy</p>
-
     </footer>
 
 </body>
-
 </html>
